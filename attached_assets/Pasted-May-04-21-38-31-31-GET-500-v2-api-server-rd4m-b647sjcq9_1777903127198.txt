@@ -1,0 +1,47 @@
+May 04 21:38:31.31
+GET
+500
+v2-api-server-rd4m-b647sjcq9-arguellesaianoel34-7308s-projects.vercel.app
+/favicon.png
+Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/var/task/artifacts/api-server/node_modules/@workspace/db/src/index.ts' imported from /var/task/artifacts/api-server/src/routes/auth.js at finalizeResolution (node:internal/modules/esm/resolve:281:11) at moduleResolve (node:internal/modules/esm/resolve:871:10) at moduleResolveWithNodePath (node:internal/modules/esm/resolve:997:14) at defaultResolve (node:internal/modules/esm/resolve:1040:79) at #cachedDefaultResolve (node:internal/modules/esm/loader:719:20) at #resolveAndMaybeBlockOnLoaderThread (node:internal/modules/esm/loader:736:38) at ModuleLoader.resolveSync (node:internal/modules/esm/loader:765:52) at #resolve (node:internal/modules/esm/loader:701:17) at ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:621:35) at ModuleJob.syncLink (node:internal/modules/esm/module_job:160:33) { code: 'ERR_MODULE_NOT_FOUND', url: 'file:///var/task/artifacts/api-server/node_modules/@workspace/db/src/index.ts' } Node.js process exited with exit status: 1. The logs above can help with debugging the issue.
+May 04 21:38:28.98
+GET
+500
+v2-api-server-rd4m-b647sjcq9-arguellesaianoel34-7308s-projects.vercel.app
+/favicon.png
+Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/var/task/artifacts/api-server/node_modules/@workspace/db/src/index.ts' imported from /var/task/artifacts/api-server/src/routes/auth.js at finalizeResolution (node:internal/modules/esm/resolve:281:11) at moduleResolve (node:internal/modules/esm/resolve:871:10) at moduleResolveWithNodePath (node:internal/modules/esm/resolve:997:14) at defaultResolve (node:internal/modules/esm/resolve:1040:79) at #cachedDefaultResolve (node:internal/modules/esm/loader:719:20) at #resolveAndMaybeBlockOnLoaderThread (node:internal/modules/esm/loader:736:38) at ModuleLoader.resolveSync (node:internal/modules/esm/loader:765:52) at #resolve (node:internal/modules/esm/loader:701:17) at ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:621:35) at ModuleJob.syncLink (node:internal/modules/esm/module_job:160:33) { code: 'ERR_MODULE_NOT_FOUND', url: 'file:///var/task/artifacts/api-server/node_modules/@workspace/db/src/index.ts' } Node.js process exited with exit status: 1. The logs above can help with debugging the issue.
+May 04 21:38:27.66
+GET
+500
+v2-api-server-rd4m-b647sjcq9-arguellesaianoel34-7308s-projects.vercel.app
+/favicon.png
+Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/var/task/artifacts/api-server/node_modules/@workspace/db/src/index.ts' imported from /var/task/artifacts/api-server/src/routes/auth.js at finalizeResolution (node:internal/modules/esm/resolve:281:11) at moduleResolve (node:internal/modules/esm/resolve:871:10) at moduleResolveWithNodePath (node:internal/modules/esm/resolve:997:14) at defaultResolve (node:internal/modules/esm/resolve:1040:79) at #cachedDefaultResolve (node:internal/modules/esm/loader:719:20) at #resolveAndMaybeBlockOnLoaderThread (node:internal/modules/esm/loader:736:38) at ModuleLoader.resolveSync (node:internal/modules/esm/loader:765:52) at #resolve (node:internal/modules/esm/loader:701:17) at ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:621:35) at ModuleJob.syncLink (node:internal/modules/esm/module_job:160:33) { code: 'ERR_MODULE_NOT_FOUND', url: 'file:///var/task/artifacts/api-server/node_modules/@workspace/db/src/index.ts' } Node.js process exited with exit status: 1. The logs above can help with debugging the issue.
+May 04 21:38:27.35
+GET
+500
+v2-api-server-rd4m-b647sjcq9-arguellesaianoel34-7308s-projects.vercel.app
+/favicon.ico
+Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/var/task/artifacts/api-server/node_modules/@workspace/db/src/index.ts' imported from /var/task/artifacts/api-server/src/routes/auth.js at finalizeResolution (node:internal/modules/esm/resolve:281:11) at moduleResolve (node:internal/modules/esm/resolve:871:10) at moduleResolveWithNodePath (node:internal/modules/esm/resolve:997:14) at defaultResolve (node:internal/modules/esm/resolve:1040:79) at #cachedDefaultResolve (node:internal/modules/esm/loader:719:20) at #resolveAndMaybeBlockOnLoaderThread (node:internal/modules/esm/loader:736:38) at ModuleLoader.resolveSync (node:internal/modules/esm/loader:765:52) at #resolve (node:internal/modules/esm/loader:701:17) at ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:621:35) at ModuleJob.syncLink (node:internal/modules/esm/module_job:160:33) { code: 'ERR_MODULE_NOT_FOUND', url: 'file:///var/task/artifacts/api-server/node_modules/@workspace/db/src/index.ts' } Node.js process exited with exit status: 1. The logs above can help with debugging the issue.
+May 04 21:38:25.02
+GET
+500
+v2-api-server-rd4m-b647sjcq9-arguellesaianoel34-7308s-projects.vercel.app
+/favicon.ico
+Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/var/task/artifacts/api-server/node_modules/@workspace/db/src/index.ts' imported from /var/task/artifacts/api-server/src/routes/auth.js at finalizeResolution (node:internal/modules/esm/resolve:281:11) at moduleResolve (node:internal/modules/esm/resolve:871:10) at moduleResolveWithNodePath (node:internal/modules/esm/resolve:997:14) at defaultResolve (node:internal/modules/esm/resolve:1040:79) at #cachedDefaultResolve (node:internal/modules/esm/loader:719:20) at #resolveAndMaybeBlockOnLoaderThread (node:internal/modules/esm/loader:736:38) at ModuleLoader.resolveSync (node:internal/modules/esm/loader:765:52) at #resolve (node:internal/modules/esm/loader:701:17) at ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:621:35) at ModuleJob.syncLink (node:internal/modules/esm/module_job:160:33) { code: 'ERR_MODULE_NOT_FOUND', url: 'file:///var/task/artifacts/api-server/node_modules/@workspace/db/src/index.ts' } Node.js process exited with exit status: 1. The logs above can help with debugging the issue.
+May 04 21:38:24.12
+GET
+500
+v2-api-server-rd4m-b647sjcq9-arguellesaianoel34-7308s-projects.vercel.app
+/favicon.png
+Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/var/task/artifacts/api-server/node_modules/@workspace/db/src/index.ts' imported from /var/task/artifacts/api-server/src/routes/auth.js at finalizeResolution (node:internal/modules/esm/resolve:281:11) at moduleResolve (node:internal/modules/esm/resolve:871:10) at moduleResolveWithNodePath (node:internal/modules/esm/resolve:997:14) at defaultResolve (node:internal/modules/esm/resolve:1040:79) at #cachedDefaultResolve (node:internal/modules/esm/loader:719:20) at #resolveAndMaybeBlockOnLoaderThread (node:internal/modules/esm/loader:736:38) at ModuleLoader.resolveSync (node:internal/modules/esm/loader:765:52) at #resolve (node:internal/modules/esm/loader:701:17) at ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:621:35) at ModuleJob.syncLink (node:internal/modules/esm/module_job:160:33) { code: 'ERR_MODULE_NOT_FOUND', url: 'file:///var/task/artifacts/api-server/node_modules/@workspace/db/src/index.ts' } Node.js process exited with exit status: 1. The logs above can help with debugging the issue.
+May 04 21:38:23.70
+GET
+500
+v2-api-server-rd4m-b647sjcq9-arguellesaianoel34-7308s-projects.vercel.app
+/favicon.ico
+Error [ERR_MODULE_NOT_FOUND]: Cannot find module '/var/task/artifacts/api-server/node_modules/@workspace/db/src/index.ts' imported from /var/task/artifacts/api-server/src/routes/auth.js at finalizeResolution (node:internal/modules/esm/resolve:281:11) at moduleResolve (node:internal/modules/esm/resolve:871:10) at moduleResolveWithNodePath (node:internal/modules/esm/resolve:997:14) at defaultResolve (node:internal/modules/esm/resolve:1040:79) at #cachedDefaultResolve (node:internal/modules/esm/loader:719:20) at #resolveAndMaybeBlockOnLoaderThread (node:internal/modules/esm/loader:736:38) at ModuleLoader.resolveSync (node:internal/modules/esm/loader:765:52) at #resolve (node:internal/modules/esm/loader:701:17) at ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:621:35) at ModuleJob.syncLink (node:internal/modules/esm/module_job:160:33) { code: 'ERR_MODULE_NOT_FOUND', url: 'file:///var/task/artifacts/api-server/node_modules/@workspace/db/src/index.ts' } Node.js process exited with exit status: 1. The logs above can help with debugging the issue.
+May 04 21:38:23.32
+GET
+500
+v2-api-server-rd4m-b647sjcq9-arguellesaianoel34-7308s-projects.vercel.app
+/
